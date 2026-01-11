@@ -1,0 +1,6 @@
+export const smokeScenario = {
+  executor: 'constant-vus',
+  vus: 1,
+  duration: '1m',
+  exec: 'smoke',
+};
