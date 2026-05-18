@@ -12,7 +12,6 @@ This repository demonstrates **real-world load testing practices**, including da
 ![Scenario Based](https://img.shields.io/badge/Execution-Scenario_Based-purple)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-Ready-2088FF)
 ![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=github-actions)
-![License](https://img.shields.io/github/license/YOUR_USERNAME/YOUR_REPO)
 
 ---
 
