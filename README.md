@@ -3,6 +3,17 @@
 A professional, modular **k6 load testing framework** built to performance-test the public **BlazeDemo** web application.
 This repository demonstrates **real-world load testing practices**, including data-driven testing, custom metrics, reusable utilities, and scenario-based execution.
 
+![k6](https://img.shields.io/badge/k6-Load_Testing-7D64FF?logo=k6)
+![Performance Testing](https://img.shields.io/badge/Testing-Performance-orange)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
+![Modular Framework](https://img.shields.io/badge/Framework-Modular-blue)
+![Data Driven](https://img.shields.io/badge/Testing-Data_Driven-success)
+![Custom Metrics](https://img.shields.io/badge/Metrics-Custom-red)
+![Scenario Based](https://img.shields.io/badge/Execution-Scenario_Based-purple)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Ready-2088FF)
+![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=github-actions)
+![License](https://img.shields.io/github/license/YOUR_USERNAME/YOUR_REPO)
+
 ---
 
 ## 🚀 Project Overview
