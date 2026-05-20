@@ -1,8 +1,5 @@
 # k6 BlazeDemo Load Testing Framework
 
-A professional, modular **k6 load testing framework** built to performance-test the public **BlazeDemo** web application.
-This repository demonstrates **real-world load testing practices**, including data-driven testing, custom metrics, reusable utilities, and scenario-based execution.
-
 ![k6](https://img.shields.io/badge/k6-Load_Testing-7D64FF?logo=k6)
 ![Performance Testing](https://img.shields.io/badge/Testing-Performance-orange)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
@@ -12,6 +9,24 @@ This repository demonstrates **real-world load testing practices**, including da
 ![Scenario Based](https://img.shields.io/badge/Execution-Scenario_Based-purple)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-Ready-2088FF)
 ![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=github-actions)
+
+A professional, modular **k6 load testing framework** built to performance-test the public **BlazeDemo** web application.
+This repository demonstrates **real-world load testing practices**, including data-driven testing, custom metrics, reusable utilities, and scenario-based execution.
+
+## Key Highlights
+
+- Performance testing framework built using k6  
+- Supports smoke, load, stress, and spike testing scenarios  
+- Simulates concurrent virtual users and real-world traffic patterns  
+- Custom thresholds and performance assertions implemented  
+- Captures response time, throughput, and error-rate metrics  
+- HTML report generation for result visualization  
+- Reusable and modular test script structure  
+- Custom metrics and validation checks included  
+- Parameterized configurations for flexible execution  
+- Designed to identify bottlenecks and scalability issues  
+- Lightweight and maintainable performance testing architecture  
+- CI/CD-ready setup for automated performance validation  
 
 ---
 
