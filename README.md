@@ -28,6 +28,15 @@ This repository demonstrates **real-world load testing practices**, including da
 - Lightweight and maintainable performance testing architecture  
 - CI/CD-ready setup for automated performance validation  
 
+*Test execution demo*
+
+![Demo](screenshots/k601.gif)
+
+*Test Reporting showing test results*
+
+![k6 HTML Summary Report](screenshots/k6-summary-report1.png)
+
+
 ---
 
 ## 🚀 Project Overview
